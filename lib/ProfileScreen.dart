@@ -26,7 +26,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
               Text('avoymollick250',
                   style: TextStyle(
                       color: Colors.white, fontWeight: FontWeight.bold)),
-              SizedBox(width: 8),
+              SizedBox(width: 7),
               Icon(
                 Icons.menu,
                 color: Colors.white,
