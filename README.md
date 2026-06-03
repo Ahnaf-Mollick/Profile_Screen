@@ -1,16 +1,28 @@
-# insta_profile
+# 📸 Instagram Profile Clone
 
-A new Flutter project.
+A Flutter practice project that replicates the Instagram profile screen UI to strengthen understanding of layout design and widget structuring.
 
-## Getting Started
+## 📱 Features
 
-This project is a starting point for a Flutter application.
+- 👤 Profile header with avatar, username, and bio  
+- 🔢 Post, follower, and following counters  
+- 🖼️ Grid view of posts  
+- 🎨 Clean and responsive UI similar to Instagram  
+- 📐 Pixel-aligned layout using Flutter widgets  
 
-A few resources to get you started if this is your first Flutter project:
+## 🎯 Purpose
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+This project was built to practice:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter layout system (Row, Column, Expanded, GridView)  
+- UI structuring and widget composition  
+- Responsive design principles  
+- Styling and alignment techniques  
+- Recreating real-world app interfaces  
+
+## 🖼️ Screenshot
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d6c562e6-55b7-4b93-a638-bcd46c9f9342" width="300" alt="Instagram Profile Clone"/>
+</p>
+
